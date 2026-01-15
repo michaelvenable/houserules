@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Rules - 8-Ball</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>House Rules</h1>
+        <p>8-Ball</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>About These Rules</h2>
+            <p>These house rules follow a simplified variation of 8-ball commonly played in pool halls called
+            "Straight 8."</p>
+        </section>
+
+        <section>
+            <h2>The Break</h2>
+            <ul>
+                <li>Rack with 8-ball in center, solid in one corner, stripe in the other
+                    <figure class="rack-diagram">
+                        <svg viewBox="0 0 180 150" aria-label="Proper rack formation diagram">
+                            <!-- Row 1: apex (1 ball) -->
+                            <circle cx="90" cy="18" r="15" fill="#666"/>
+                            <!-- Row 2: 2 balls -->
+                            <circle cx="74" cy="46" r="15" fill="#666"/>
+                            <circle cx="106" cy="46" r="15" fill="#666"/>
+                            <!-- Row 3: 3 balls (8-ball in center) -->
+                            <circle cx="58" cy="74" r="15" fill="#666"/>
+                            <circle cx="90" cy="74" r="15" fill="#111"/>
+                            <text x="90" y="79" text-anchor="middle" fill="white" font-size="14" font-weight="bold">8</text>
+                            <circle cx="122" cy="74" r="15" fill="#666"/>
+                            <!-- Row 4: 4 balls -->
+                            <circle cx="42" cy="102" r="15" fill="#666"/>
+                            <circle cx="74" cy="102" r="15" fill="#666"/>
+                            <circle cx="106" cy="102" r="15" fill="#666"/>
+                            <circle cx="138" cy="102" r="15" fill="#666"/>
+                            <!-- Row 5: 5 balls (solid corner, stripe corner) -->
+                            <circle cx="26" cy="130" r="15" fill="#e8b923"/>
+                            <circle cx="58" cy="130" r="15" fill="#666"/>
+                            <circle cx="90" cy="130" r="15" fill="#666"/>
+                            <circle cx="122" cy="130" r="15" fill="#666"/>
+                            <!-- Stripe ball: white with yellow stripe -->
+                            <circle cx="154" cy="130" r="15" fill="white"/>
+                            <rect x="139" y="125" width="30" height="10" fill="#e8b923"/>
+                            <circle cx="154" cy="130" r="15" fill="none" stroke="#ccc" stroke-width="1"/>
+                        </svg>
+                        <figcaption>Solid in one corner, stripe in the other</figcaption>
+                    </figure>
+                </li>
+                <li>Making the 8-ball on the break is a win</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Choosing Groups</h2>
+            <ul>
+                <li>Groups (solids/stripes) are determined by the first ball pocketed, even on the break</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Gameplay</h2>
+            <ul>
+                <li>Call pocket on the 8-ball, banks, and combinations</li>
+                <li>Obvious straight shots do not need to be called</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Fouls</h2>
+            <ul>
+                <li>Scratch: opponent shoots from the kitchen (behind the head string)</li>
+                <li>No foul for accidentally hitting the wrong ball or missing rail contact</li>
+            </ul>
+        </section>
+
+        <section class="loss">
+            <h2>Loss of Game</h2>
+            <ul>
+                <li>Pocketing the 8-ball before clearing your group</li>
+                <li>Pocketing the 8-ball in the wrong pocket</li>
+                <li>Scratching while pocketing the 8-ball</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Have fun and play fair!</p>
+    </footer>
+</body>
+</html>
